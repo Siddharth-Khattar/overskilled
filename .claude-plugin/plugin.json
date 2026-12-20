@@ -1,0 +1,9 @@
+{
+  "name": "overskilled",
+  "description": "A personal collection of agent skills that are unrelated to each other and each useful on its own",
+  "author": {
+    "name": "Siddharth Khattar"
+  },
+  "repository": "https://github.com/Siddharth-Khattar/overskilled",
+  "license": "MIT"
+}

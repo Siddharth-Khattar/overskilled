@@ -1,0 +1,14 @@
+{
+  "name": "overskilled",
+  "description": "A personal collection of agent skills",
+  "owner": {
+    "name": "Siddharth Khattar"
+  },
+  "plugins": [
+    {
+      "name": "overskilled",
+      "source": "./",
+      "description": "Every skill in the overskilled collection"
+    }
+  ]
+}
